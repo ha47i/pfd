@@ -1,0 +1,152 @@
+{
+  "_readme": [
+    "本文件是 PDF 批注应用的默认配置。修改后刷新页面（建议 Ctrl+Shift+R）即可生效。",
+    "所有字段都可省略：缺失或非法的值会自动回退到程序内置默认值，不会导致应用无法启动。",
+    "颜色必须是 6 位十六进制，例如 \"#ff3300\"。数组整体替换（不是追加）。",
+    "范围类字段（min/max/step）：min <= max，step > 0；min/max 用来限制滑块和输入，step 是滑动步长。"
+  ],
+
+  "viewer": {
+    "_comment": "打开 PDF 后的初始视图",
+    "layout": "single",
+    "_layout": "页面布局：single = 单页 / double = 双页 / horizontal = 横向连续",
+    "fit": "width",
+    "_fit": "初始适应方式：width = 适应宽度 / height = 适应高度"
+  },
+
+  "annotator": {
+    "_comment": "批注工具栏的初始工具与默认参数",
+    "defaultTool": "pen",
+    "_defaultTool": "进入批注模式时的默认工具：hand（手）/ pen（笔）/ highlighter（荧光笔）/ eraser（擦除）",
+
+    "pen": {
+      "_comment": "普通笔默认设置",
+      "style": "solid",
+      "_style": "线型：solid（实线）/ dashed（虚线）/ dashdot（点划线）",
+      "mode": "free",
+      "_mode": "绘制模式：free（自由）/ line（直线）",
+      "isArrow": false,
+      "_isArrow": "是否画箭头",
+      "width": 2,
+      "_width": "线宽（100% 缩放下的 CSS 像素），必须在 limits.penWidth 区间内",
+      "color": "#111111",
+      "_color": "默认颜色（6 位十六进制）"
+    },
+
+    "highlighter": {
+      "_comment": "荧光笔默认设置（固定实线、自由模式、无箭头）",
+      "width": 14,
+      "_width": "线宽，必须在 limits.highlighterWidth 区间内",
+      "color": "#facc15",
+      "_color": "默认颜色",
+      "opacity": 0.4,
+      "_opacity": "透明度（0.1 ~ 1），必须在 limits.opacity 区间内",
+      "layerOrder": "below",
+      "_layerOrder": "叠放层级：below（压在普通笔迹下方）/ above（盖在普通笔迹上方）"
+    },
+
+    "eraser": {
+      "_comment": "橡皮擦默认设置",
+      "radius": 12,
+      "_radius": "擦除半径（CSS 像素），必须在 limits.radius 区间内"
+    },
+
+    "hand": {
+      "_comment": "非“手”工具时，多指操作的行为",
+      "multiTouch": "zoom-pan",
+      "_multiTouch": "multi-draw（多笔同画）/ zoom-pan（缩放与移动）/ pan（仅移动）/ zoom（仅缩放）"
+    },
+
+    "limits": {
+      "_comment": "可调参数的允许区间：同时控制设置面板的滑块范围与数值校验",
+      "penWidth": {
+        "_comment": "笔的线宽范围（CSS 像素）；最小 0.5 已经非常细，可按 0.5 微调",
+        "min": 0.5,
+        "max": 20,
+        "step": 0.5
+      },
+      "highlighterWidth": {
+        "_comment": "荧光笔的线宽范围（CSS 像素）；荧光笔本身要粗，最小 1、最大 40",
+        "min": 1,
+        "max": 80,
+        "step": 0.5
+      },
+      "opacity": {
+        "_comment": "荧光笔透明度范围",
+        "min": 0.2,
+        "max": 0.8,
+        "step": 0.05
+      },
+      "radius": {
+        "_comment": "橡皮擦半径范围",
+        "min": 2,
+        "max": 80,
+        "step": 1
+      }
+    }
+  },
+
+  "colors": {
+    "_comment": "设置面板里的预设颜色；点“自定义”仍可任选颜色。数组整体替换。",
+    "pen": {
+      "_comment": "普通笔预设色（24 个）",
+      "_values": [
+        "#111111",
+        "#374151",
+        "#6b7280",
+        "#ffffff",
+        "#dc2626",
+        "#ef4444",
+        "#f97316",
+        "#f59e0b",
+        "#facc15",
+        "#84cc16",
+        "#22c55e",
+        "#10b981",
+        "#14b8a6",
+        "#06b6d4",
+        "#3b82f6",
+        "#2563eb",
+        "#6366f1",
+        "#8b5cf6",
+        "#a855f7",
+        "#d946ef",
+        "#ec4899",
+        "#f43f5e",
+        "#92400e",
+        "#78350f"
+      ]
+    },
+    "highlighter": {
+      "_comment": "荧光笔预设色（14 个）",
+      "_values": [
+        "#fff066",
+        "#facc15",
+        "#fde68a",
+        "#fca5a5",
+        "#f87171",
+        "#f9a8d4",
+        "#f0abfc",
+        "#c4b5fd",
+        "#93c5fd",
+        "#67e8f9",
+        "#86efac",
+        "#bef264",
+        "#fdba74",
+        "#e5e7eb"
+      ]
+    }
+  },
+
+  "outline": {
+    "_comment": "目录面板",
+    "defaultCollapsed": true,
+    "_defaultCollapsed": "打开目录时是否默认全部折叠（true = 折叠）"
+  },
+
+  "export": {
+    "_comment": "导出 PDF 的设置",
+    "fileNamePrefix": "已编辑-",
+    "_fileNamePrefix": "导出文件名前缀，最终文件名 = 前缀 + 原文件名（去掉 .pdf）"
+  }
+}

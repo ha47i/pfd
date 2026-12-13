@@ -1,0 +1,2 @@
+pdfjs 是 6.5.438 Legacy
+pdf-lib 是原版 1.17.1

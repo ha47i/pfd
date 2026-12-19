@@ -5,7 +5,6 @@
     "颜色必须是 6 位十六进制，例如 \"#ff3300\"。数组整体替换（不是追加）。",
     "范围类字段（min/max/step）：min <= max，step > 0；min/max 用来限制滑块和输入，step 是滑动步长。"
   ],
-
   "viewer": {
     "_comment": "打开 PDF 后的初始视图",
     "layout": "single",
@@ -13,12 +12,10 @@
     "fit": "width",
     "_fit": "初始适应方式：width = 适应宽度 / height = 适应高度"
   },
-
   "annotator": {
     "_comment": "批注工具栏的初始工具与默认参数",
     "defaultTool": "pen",
     "_defaultTool": "进入批注模式时的默认工具：hand（手）/ pen（笔）/ highlighter（荧光笔）/ eraser（擦除）",
-
     "pen": {
       "_comment": "普通笔默认设置",
       "style": "solid",
@@ -32,7 +29,6 @@
       "color": "#111111",
       "_color": "默认颜色（6 位十六进制）"
     },
-
     "highlighter": {
       "_comment": "荧光笔默认设置（固定实线、自由模式、无箭头）",
       "width": 14,
@@ -44,37 +40,34 @@
       "layerOrder": "below",
       "_layerOrder": "叠放层级：below（压在普通笔迹下方）/ above（盖在普通笔迹上方）"
     },
-
     "eraser": {
       "_comment": "橡皮擦默认设置",
       "radius": 12,
       "_radius": "擦除半径（CSS 像素），必须在 limits.radius 区间内"
     },
-
     "hand": {
       "_comment": "非“手”工具时，多指操作的行为",
       "multiTouch": "zoom-pan",
       "_multiTouch": "multi-draw（多笔同画）/ zoom-pan（缩放与移动）/ pan（仅移动）/ zoom（仅缩放）"
     },
-
     "limits": {
       "_comment": "可调参数的允许区间：同时控制设置面板的滑块范围与数值校验",
       "penWidth": {
         "_comment": "笔的线宽范围（CSS 像素）；最小 0.5 已经非常细，可按 0.5 微调",
         "min": 0.5,
-        "max": 20,
+        "max": 10,
         "step": 0.5
       },
       "highlighterWidth": {
         "_comment": "荧光笔的线宽范围（CSS 像素）；荧光笔本身要粗，最小 1、最大 40",
         "min": 1,
-        "max": 80,
+        "max": 40,
         "step": 0.5
       },
       "opacity": {
         "_comment": "荧光笔透明度范围",
         "min": 0.2,
-        "max": 0.8,
+        "max": 0.6,
         "step": 0.05
       },
       "radius": {
@@ -85,14 +78,12 @@
       }
     }
   },
-
   "colors": {
     "_comment": "设置面板里的预设颜色；点“自定义”仍可任选颜色。数组整体替换。",
     "pen": {
       "_comment": "普通笔预设色（24 个）",
       "_values": [
         "#111111",
-        "#374151",
         "#6b7280",
         "#ffffff",
         "#dc2626",
@@ -113,8 +104,7 @@
         "#d946ef",
         "#ec4899",
         "#f43f5e",
-        "#92400e",
-        "#78350f"
+        "#92400e"
       ]
     },
     "highlighter": {
@@ -137,16 +127,149 @@
       ]
     }
   },
-
   "outline": {
     "_comment": "目录面板",
     "defaultCollapsed": true,
     "_defaultCollapsed": "打开目录时是否默认全部折叠（true = 折叠）"
   },
-
   "export": {
     "_comment": "导出 PDF 的设置",
     "fileNamePrefix": "已编辑-",
     "_fileNamePrefix": "导出文件名前缀，最终文件名 = 前缀 + 原文件名（去掉 .pdf）"
+  },
+  "about": {
+    "_comment": "关于界面与软件信息：这里的内容全部可自定义，不需要改 HTML；链接数量由 links 数组决定。",
+    "title": "关于",
+    "_title": "关于弹窗的标题",
+    "icon": "icon.webp",
+    "_icon": "关于界面的图标路径（相对 src 或完整 URL）",
+    "iconAlt": "梧桐 PDF 图标",
+    "_iconAlt": "图标替代文本",
+    "name": "梧桐 PDF",
+    "_name": "关于界面显示的软件名称",
+    "shortName": "梧桐",
+    "_shortName": "窗口标题中共使用的简称；留空则使用 name",
+    "version": "1.0.7r",
+    "_version": "版本名称/版本号；同时作为应用的版本信息",
+    "versionLabel": "版本",
+    "_versionLabel": "版本前缀，显示为「版本 0.1.0」",
+    "documentTitle": "梧桐 · PDF 批注",
+    "_documentTitle": "页面初始标题",
+    "menuLabel": "关于",
+    "_menuLabel": "“更多”菜单里关于入口的文字",
+    "linksLabel": "相关链接",
+    "_linksLabel": "链接区域的辅助说明文字",
+    "links": [
+      {
+        "label": "网页版 Web version",
+        "url": "https://pdf.luckyy.qzz.io/"
+      },
+      {
+        "label": "Github",
+        "url": "https://github.com/ha47i/WutongPDF"
+      },
+      {
+        "label": "官网 Official website",
+        "url": "https://wutong.luckyy.qzz.io/"
+      }
+    ],
+    "_links": "链接数组，可写 0 个、1 个或任意多个；label 是按钮文字，url 只接受 http/https 地址。",
+    "closeLabel": "关闭 Close",
+    "_closeLabel": "关于弹窗关闭按钮的文字"
+  },
+  "i18n": {
+    "_comment": "界面语言：每个语言包都是独立的 JSON 文件，messages 按界面原文翻译，patterns 处理带数字/变量但格式固定的文本。",
+    "language": "system",
+    "_language": "当前语言：zh-CN（简体中文）或 en（English）；写 system 则跟随系统语言。",
+    "packs": {
+      "zh-CN": "locales/zh-CN.json",
+      "en": "locales/en.json"
+    },
+    "_packs": "语言代码 → 语言包路径。新增语言只需新增一个 JSON 并在这里登记。"
+  },
+  "debug": {
+    "_comment": "调试功能：enabled 控制“更多”里是否直接显示调试入口；implicitEnabled 控制隐式入口（在跳至面板输入 implicitKeyword 并回车）。",
+    "enabled": true,
+    "implicitEnabled": true,
+    "_implicitEnabled": "是否启用隐式 debug 入口；false 时跳至输入框输入关键词无效",
+    "implicitKeyword": "--debug--",
+    "_implicitKeyword": "跳至面板里触发的关键词（默认 --debug--，不区分大小写）"
+  },
+  "tuning": {
+    "_comment": "数值与动效调参：修改后刷新页面即可生效；所有字段都有内置默认值。",
+    "viewer": {
+      "_comment": "阅读器缩放、滚动、边缘回弹、惯性、文字层与刷新节流（单位 ms 的字段名带 Ms 后缀）",
+      "minZoomRatio": 0.1,
+      "maxZoomRatio": 10,
+      "absMinScale": 0.0001,
+      "absMaxScale": 500,
+      "zoomStep": 1.2,
+      "gapPt": 8,
+      "paddingPt": 12,
+      "gapRange": [
+        6,
+        64
+      ],
+      "paddingRange": [
+        12,
+        96
+      ],
+      "firstPaintTimeoutMs": 1500,
+      "renderHoldMs": 300,
+      "textLayerDelayMs": 250,
+      "textLayerChunk": 120,
+      "maxTextLayers": 6,
+      "maxRefreshPages": 6,
+      "momentumGain": 1.6,
+      "momentumDecay": 0.965,
+      "pageSyncHoldMs": 140,
+      "edgeBounceLimit": 56,
+      "edgeBounceFactor": 0.35,
+      "edgeReturnMs": 300,
+      "wheelZoomSensitivity": 0.0025,
+      "wheelCommitDelayMs": 180,
+      "scrollIdleMs": 200
+    },
+    "ui": {
+      "_comment": "四模式胶囊动画、书写后的模糊保持、滚动条两端边距",
+      "dockMoveMs": 450,
+      "dockScaleMs": 180,
+      "dockColorMs": 160,
+      "dockMovingColorLight": "rgba(59, 59, 59, 0.24)",
+      "dockMovingColorDark": "rgba(255, 255, 255, 0.27)",
+      "interactionBlurHoldMs": 500,
+      "scrollbarTrackInset": 24
+    },
+    "image": {
+      "_comment": "批注模式整页大图/缩略图的像素预算与清晰度阈值",
+      "maxWidth": 4000,
+      "maxHeight": 5000,
+      "maxPixels": 12000000,
+      "maxDpr": 3,
+      "sharpenRatio": 1.15,
+      "shrinkRatio": 1.8,
+      "minShrinkWidth": 640,
+      "thumbWidth": 192,
+      "thumbCacheLimit": 32
+    },
+    "tiles": {
+      "_comment": "高清分块：预取范围、起停阈值、块尺寸、并发块数与内存/DPR上限",
+      "prefetchRatio": 0.2,
+      "backdropMaxPixels": 2500000,
+      "enterRatio": 0.85,
+      "exitRatio": 0.95,
+      "sizes": [
+        512,
+        640,
+        768,
+        1024
+      ],
+      "maxPerPage": 12,
+      "maxPixels": 16000000,
+      "maxDpr": 3,
+      "fadeMs": 150,
+      "retryDelayMs": 120,
+      "maxRetries": 3
+    }
   }
 }

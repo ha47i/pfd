@@ -232,7 +232,8 @@
     "一键展开": "Expand all",
     "，说明当前批注尚未保存。打开新 PDF 前请选择：": ", because annotations have not been saved. Choose before opening a new PDF:",
     "该页上的批注会一并删除，此操作不能撤销。": "Annotations on this page will also be deleted. This cannot be undone.",
-    "无法加载语言包": "Unable to load language pack"
+    "无法加载语言包": "Unable to load language pack",
+    "不透明度": "Opacity"
   },
   "patterns": [
     {

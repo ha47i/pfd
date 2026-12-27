@@ -26,7 +26,7 @@
       "_isArrow": "是否画箭头",
       "width": 2,
       "_width": "线宽（100% 缩放下的 CSS 像素），必须在 limits.penWidth 区间内",
-      "color": "#111111",
+      "color": "#dc2626",
       "_color": "默认颜色（6 位十六进制）"
     },
     "highlighter": {
@@ -149,7 +149,7 @@
     "_name": "关于界面显示的软件名称",
     "shortName": "梧桐",
     "_shortName": "窗口标题中共使用的简称；留空则使用 name",
-    "version": "1.0.7r",
+    "version": "1.0.9r",
     "_version": "版本名称/版本号；同时作为应用的版本信息",
     "versionLabel": "版本",
     "_versionLabel": "版本前缀，显示为「版本 0.1.0」",
@@ -189,7 +189,7 @@
   },
   "debug": {
     "_comment": "调试功能：enabled 控制“更多”里是否直接显示调试入口；implicitEnabled 控制隐式入口（在跳至面板输入 implicitKeyword 并回车）。",
-    "enabled": true,
+    "enabled": false,
     "implicitEnabled": true,
     "_implicitEnabled": "是否启用隐式 debug 入口；false 时跳至输入框输入关键词无效",
     "implicitKeyword": "--debug--",
@@ -221,7 +221,7 @@
       "maxTextLayers": 6,
       "maxRefreshPages": 6,
       "momentumGain": 1.6,
-      "momentumDecay": 0.965,
+      "momentumDecay": 0.85,
       "pageSyncHoldMs": 140,
       "edgeBounceLimit": 56,
       "edgeBounceFactor": 0.35,
